@@ -1,3 +1,24 @@
 # Microservices Health Monitor
 
-A real-time microservices monitoring dashboard that tracks health, latency, error rates, and resource utilization across distributed services. Features beautiful animated charts, alerting rules, and service dependency mapping.
+Real-time monitoring dashboard for distributed microservices.
+
+## Tech Stack
+- React + TypeScript + TailwindCSS
+- Node.js + Express + WebSocket
+- Recharts for data visualization
+
+## Getting Started
+```bash
+npm install
+npm run dev
+```
+
+## Features
+- Real-time health indicators
+- Latency and throughput charts
+- Service dependency mapping
+- Configurable alerting
+- Error rate tracking
+
+## Author
+Ankit Sharma - Microservices Architecture Expert
